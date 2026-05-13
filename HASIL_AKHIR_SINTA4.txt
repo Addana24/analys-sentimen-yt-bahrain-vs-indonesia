@@ -1,0 +1,4 @@
+RINGKASAN HASIL IMPROVED
+Accuracy: 0.8832
+F1-Score: 0.8817
+Best Params: {'clf__lr__C': 10, 'features__char__tfidf__max_features': 5000, 'features__word__tfidf__max_features': 10000}
